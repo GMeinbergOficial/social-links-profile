@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Social Links</title>
+
+  <style>
+    body {
+      background-color: hsl(0, 0%, 8%); /* FUNDO ESCURO */
+      color: white;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background-color: #064584; /* APENAS A CAIXA AZUL */
+      padding: 30px;
+      width: 320px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0px 0px 25px rgba(0,0,0,0.4);
+    }
+
+    .card img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 2px solid white;
+    }
+
+    .card h1 {
+      font-size: 22px;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .card p.location {
+      color: #ffff66;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .links a {
+      display: block;
+      padding: 12px;
+      margin: 8px 0;
+      background-color: rgba(255,255,255,0.25);
+      text-decoration: none;
+      color: white;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+      border: 1px solid rgba(255,255,255,0.4);
+    }
+
+    .links a:hover {
+      background-color: rgba(255, 255, 255, 0.7);
+      color: black;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <img src="./assets/images/profile.jpg" alt="Foto do perfil">
+
+    <h1>Guilherme Meinberg</h1>
+    <p class="location">Brasil</p>
+    <p>"Compartilhando conhecimento sobre investimentos e finanças."</p>
+
+    <div class="links">
+      <a href="https://www.instagram.com/guilherme_meinberg_invest?igsh=MWJ0NHZqd3FxMTdxMg%3D%3D&utm_source=qr" target="_blank">Instagram</a>
+      <a href="https://www.linkedin.com/in/guilherme-morais-89ab3b315?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">LinkedIn</a>
+      <a href="https://x.com/guilher02925467?s=21" target="_blank">Twitter / X</a>
+    </div>
+  </div>
+
+</body>
+</html>
